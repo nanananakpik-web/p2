@@ -1,0 +1,10 @@
+{
+  "description": "요청한 기능이 구현 가능한지 확인하고, 구현 여부와 필요한 사항을 안내합니다.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
